@@ -1,0 +1,83 @@
+@font-face {
+    font-family: 'Griun';
+    src: url('font/Griun_OMIRI-Rg.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; list-style: none; text-decoration: none; }
+html { scroll-behavior: smooth; }
+body { width: 100%; color: #102f49; background: #fff; font-family: 'Griun', serif; }
+header { width: 100%; height: 3.8vw; background: #082d49; }
+nav { width: 92%; height: 100%; margin: auto; display: flex; align-items: center; justify-content: space-between; }
+.logo, nav a { color: #d8e1e8; }
+.logo, nav ul a { font-family: 'Noto Serif KR', serif; font-size: .75vw; font-weight: normal; letter-spacing: .08em; }
+nav ul { display: flex; align-items: center; gap: 3.2vw; }
+
+/* 작가 소개 */
+.profile { width: 100%; height: 47vw; background: #082d49; position: relative; color: #e5edf2; }
+.profile-copy { position: absolute; left: 2.1%; top: 13%; }
+.profile-copy h1 { font-family: 'Noto Serif KR', serif; font-size: 3.8vw; line-height: 1.2; font-weight: 400; letter-spacing: .02em; }
+.profile-copy .english { margin-top: .3vw; font-family: 'Griun', serif; font-size: 1.45vw; color: #c5d1da; }
+.profile-copy .tagline { margin-top: 2.4vw; font-family: 'Griun', serif; font-size: 1.35vw; line-height: 1.65; letter-spacing: .03em; }
+.artist-photo { position: absolute; width: 55%; height: 36.7vw; right: 6.4%; top: 3.2vw; }
+.artist-photo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+
+/* 대표작 */
+.representative { width: 100%; height: 134vw; position: relative; overflow: hidden; background: url('img/work5.webp') center 48% / cover no-repeat; }
+.representative:before { content: ''; position: absolute; inset: 0; background: rgba(0, 65, 111, .08); }
+.book-box { position: absolute; left: 6.3%; top: 14.5%; width: 46%; height: 54vw; padding: 3.2vw 3.8vw; background: rgba(255,255,255,.58); }
+.book-box img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.book-copy { position: absolute; left: 57.2%; top: 15%; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.14); font-family: 'Griun', serif; }
+.book-copy h2 { font-size: 3.8vw; font-weight: normal; line-height: 1.25; margin-bottom: .8vw; }
+.book-copy p { font-size: 1.45vw; line-height: 1.7; }
+.book-copy .book-detail { display: inline-block; padding-bottom: .28vw; border-bottom: 1px solid rgba(255,255,255,.9); }
+.book-copy .award { margin-top: 4vw; }
+.exhibitions { position: absolute; left: 6.5%; top: 61%; color: #102f49; font-family: 'Griun', serif; }
+.exhibitions h3 { font-size: 3.1vw; font-weight: normal; margin-bottom: .8vw; }
+.exhibitions p { font-size: 1.25vw; line-height: 1.85; }
+
+/* 작품 갤러리: 카메라 사진을 화면 전체에 고정하고 스크롤에 따라 패널 색이 전환 */
+.gallery { width: 100%; }
+.gallery-row { width: 100%; height: 65.7vw; position: relative; overflow: hidden; background-image: url('img/camera_background.webp'); background-repeat: no-repeat; background-position: center 54%; background-size: cover; background-attachment: fixed; }
+.gallery-row:before { content: ''; position: absolute; inset: 0; pointer-events: none; }
+.row-one:before { background: rgba(220, 228, 194, .34); }
+.row-two:before { background: rgba(177, 220, 235, .34); }
+.row-three:before { background: rgba(230, 231, 220, .34); }
+.row-four:before { background: rgba(203, 207, 177, .34); }
+.row-five:before { background: rgba(190, 183, 177, .34); }
+.photo-frame { position: absolute; z-index: 1; top: 8%; width: 42%; aspect-ratio: .80; padding: 2.2vw; background: rgba(255,255,255,.84); }
+.photo-frame img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.photo-frame.left { left: 5%; transform: rotate(-7deg); }
+.photo-frame.right { right: 5%; transform: rotate(-7deg); }
+.row-four .photo-frame.right { transform: rotate(7deg); }
+.row-five .photo-frame.left { transform: rotate(-7deg); }
+
+/* 하단 작가 소개: 피그마의 흰 여백과 하단 가로 이미지 비율 유지 */
+.biography { width: 100%; min-height: 37.5vw; padding: 4.5vw 4.5% 3.5vw; background: #fff; color: #263b4a; font-family: 'Griun', serif; }
+.biography p { width: 100%; font-size: 1.25vw; line-height: 1.7; letter-spacing: .015em; margin-bottom: 1.1vw; }
+.bottom-art { width: 86%; height: 12vw; margin-top: -1.8vw; margin-bottom: 1.8vw; margin-right: auto; position: relative; top: -0.5vw; overflow: hidden; background: #fff; }
+.bottom-art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 76%; }
+
+@media (max-width: 700px) {
+    header { height: 30px; }
+    nav { width: 92%; }
+    .logo, nav ul a { font-size: 8px; }
+    nav ul { gap: 18px; }
+    .profile { height: 47vw; min-height: 260px; }
+    .profile-copy h1 { font-size: 28px; }
+    .profile-copy .english { font-size: 10px; }
+    .profile-copy .tagline { font-size: 9px; }
+    .artist-photo { width: 55%; height: auto; aspect-ratio: 1.5; right: 6.4%; top: 3.2vw; }
+    .representative { height: 134vw; min-height: 700px; background-position: center center; }
+    .book-box { width: 46%; height: 54vw; min-height: 290px; padding: 3.2vw 3.8vw; }
+    .book-copy h2 { font-size: 20px; }
+    .book-copy p { font-size: 8px; }
+    .exhibitions h3 { font-size: 17px; }
+    .exhibitions p { font-size: 7px; }
+    .gallery-row { height: 65.7vw; min-height: 300px; background-attachment: scroll; background-size: cover; }
+    .photo-frame { width: 42%; padding: 2.2vw; }
+    .biography { min-height: 37.5vw; padding: 4.5vw; }
+    .biography p { font-size: 8px; }
+    .bottom-art { width: 86%; height: 12vw; min-height: 90px; margin-top: -1.8vw; margin-bottom: 1.8vw; top: -0.5vw; }
+}
